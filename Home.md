@@ -4,7 +4,7 @@
 * started thinking about how to overcome those problems.
 
 ***
-#problem locus:
+#Problem locus:
 
 Roaming animals rushed into the farm and destroy the whole crop. so prevent the farm from animals farmers need to be present in their farm during the whole night.
 
