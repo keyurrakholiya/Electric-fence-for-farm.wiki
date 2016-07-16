@@ -1,4 +1,5 @@
 # Research needs to be done 
+* How electric fence works?
 * Which type of animal generally found roaming around farms.
 * How much voltage they can bear maximum?
 * What if any human touch the fence?
