@@ -6,7 +6,8 @@
 ***
 #Problem locus:
 
-Roaming animals rushed into the farm and destroy the whole crop. so prevent the farm from animals farmers need to be present in their farm during the whole night.
-
+In farming main problem is, roaming animals rushed into the farm and destroy the whole crop. so prevent the farm from animals farmers need to be present in their farm during the whole night.
 
 ***
+#Solution : 
+Making a system which is more low-cost, safe and efficient to prevent the farm.And the system is ELECTRIC FENCE! which will give a little shock to the animal. so animal won't die but it will run far away.
