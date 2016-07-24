@@ -1,4 +1,4 @@
-
+#Term Project(sem-V ,EC-56)
 * looking for the idea of the project.  
 * found real life problem people are facing in farms.
 * started thinking about how to overcome those problems.
